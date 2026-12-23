@@ -13,7 +13,7 @@ classifiers = [
     "Topic :: Office/Business :: Financial",
 ]
 dependencies = [
-    "fastmcp>=4.2.7",
+    "fastmcp>=4.2.10",
     "plaid-python>=47.0.0,<48",
     "requests>=2.34.2",
 ]
