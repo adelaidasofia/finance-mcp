@@ -14,7 +14,7 @@ classifiers = [
 ]
 dependencies = [
     "fastmcp>=4.2.11",
-    "plaid-python>=47.0.0,<48",
+    "plaid-python>=49.0.0,<50",
     "requests>=2.34.2",
 ]
 
